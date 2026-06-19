@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bzin12 · Personal Homepage</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      background: #f5f5f7;
+      color: #1d1d1f;
+      line-height: 1.6;
+    }
+    .container { max-width: 720px; margin: 0 auto; padding: 60px 24px; }
+
+    /* Header */
+    header { text-align: center; margin-bottom: 56px; }
+    .avatar {
+      width: 120px; height: 120px; border-radius: 50%;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      margin: 0 auto 20px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 48px; color: #fff; font-weight: 600;
+    }
+    h1 { font-size: 36px; font-weight: 700; letter-spacing: -0.02em; }
+    .subtitle { font-size: 18px; color: #6e6e73; margin-top: 6px; }
+    .tagline { font-size: 15px; color: #86868b; margin-top: 12px; }
+
+    /* Sections */
+    section { margin-bottom: 44px; }
+    h2 {
+      font-size: 20px; font-weight: 600; margin-bottom: 16px;
+      padding-bottom: 8px; border-bottom: 2px solid #e8e8ed;
+    }
+
+    /* About */
+    #about p { font-size: 15px; color: #424245; }
+
+    /* Skills */
+    .skills { display: flex; flex-wrap: wrap; gap: 10px; }
+    .skills span {
+      background: #e8e8ed; padding: 6px 16px; border-radius: 20px;
+      font-size: 13px; color: #1d1d1f;
+    }
+
+    /* Projects */
+    .project {
+      background: #fff; border-radius: 12px; padding: 20px 24px;
+      margin-bottom: 14px; box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+      transition: box-shadow 0.2s;
+    }
+    .project:hover { box-shadow: 0 4px 12px rgba(0,0,0,0.12); }
+    .project h3 { font-size: 16px; margin-bottom: 4px; }
+    .project p { font-size: 14px; color: #6e6e73; }
+    .project a {
+      display: inline-block; margin-top: 8px; font-size: 13px;
+      color: #667eea; text-decoration: none; font-weight: 500;
+    }
+    .project a:hover { text-decoration: underline; }
+
+    /* Contact */
+    .contact-links {
+      display: flex; justify-content: center; gap: 24px; flex-wrap: wrap;
+    }
+    .contact-links a {
+      color: #424245; text-decoration: none; font-size: 14px;
+      display: inline-flex; align-items: center; gap: 6px;
+      transition: color 0.2s;
+    }
+    .contact-links a:hover { color: #667eea; }
+
+    /* Footer */
+    footer {
+      text-align: center; font-size: 13px; color: #86868b;
+      padding-top: 32px; border-top: 1px solid #e8e8ed; margin-top: 16px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar">B</div>
+      <h1>Bzin12</h1>
+      <p class="subtitle">Developer · Creator</p>
+      <p class="tagline">Code, build, repeat.</p>
+    </header>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>
+        A passionate developer exploring the intersection of web technologies and user experience.
+        Building tools that make a difference, one commit at a time.
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skills">
+        <span>JavaScript</span>
+        <span>HTML / CSS</span>
+        <span>Chrome Extensions</span>
+        <span>Git / GitHub</span>
+        <span>Web Development</span>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="project">
+        <h3>Subtitle Blocker</h3>
+        <p>Chrome extension that covers subtitles with a resizable black rectangle. Works in fullscreen.</p>
+        <a href="https://github.com/Bzin12/subtitle-blocker" target="_blank">View on GitHub →</a>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="contact-links">
+        <a href="https://github.com/Bzin12" target="_blank">GitHub</a>
+        <a href="mailto:acceptin@163.com">acceptin@163.com</a>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 Bzin12. Hosted on GitHub Pages.
+    </footer>
+  </div>
+</body>
+</html>
